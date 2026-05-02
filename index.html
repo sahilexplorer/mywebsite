@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background: #020617;
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      flex-direction: column;
+    }
+
+    .hero h2 {
+      font-size: 40px;
+    }
+
+    .hero span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      margin: 20px 0;
+      max-width: 600px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      background: #38bdf8;
+      color: #000;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 60px 50px;
+    }
+
+    .about, .projects, .contact {
+      text-align: center;
+    }
+
+    .projects .card {
+      background: #020617;
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      width: 250px;
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>YourName</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Hi, I'm <span>Your Name</span></h2>
+  <p>I am a professional video editor & content creator. I create high-quality visuals and engaging content.</p>
+  <button class="btn">Hire Me</button>
+</section>
+
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>I specialize in video editing, social media content, and branding. I help creators and businesses grow online.</p>
+</section>
+
+<section id="projects" class="projects">
+  <h2>My Projects</h2>
+  <div class="card">
+    <h3>Project 1</h3>
+    <p>Short description of project.</p>
+  </div>
+  <div class="card">
+    <h3>Project 2</h3>
+    <p>Short description of project.</p>
+  </div>
+  <div class="card">
+    <h3>Project 3</h3>
+    <p>Short description of project.</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button class="btn">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
